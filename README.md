@@ -1,121 +1,216 @@
 <div align="center">
 
-<img src="https://github.com/Flame-Codes.png" alt="Flame Codes" width="150" height="150" />
+<br />
 
-# Flame Codes
+<img src="https://github.com/Flame-Codes.png" alt="Flame Codes — Flame Naim" width="112" height="112" />
+
+<h1>FLAME CODES</h1>
+
+<p>
+  <sub><strong>FLAME NAIM</strong> &nbsp;·&nbsp; PYTHON AUTOMATION &nbsp;·&nbsp; REVERSE ENGINEERING &nbsp;·&nbsp; FULL-STACK &amp; SECURITY</sub>
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=750&lines=Python+Automation+Engineer;Software+Developer+%7C+Flame+Codes;APK+%26+Binary+Reverse+Engineer;AI+Safety+%26+Security+Research;Building+Tools+That+Work.">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=EA580C&center=true&vCenter=true&width=750&lines=Python+Automation+Engineer;Software+Developer+%7C+Flame+Codes;APK+%26+Binary+Reverse+Engineer;AI+Safety+%26+Security+Research;Building+Tools+That+Work.">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=EA580C&center=true&vCenter=true&width=750&lines=Python+Automation+Engineer;Software+Developer+%7C+Flame+Codes;APK+%26+Binary+Reverse+Engineer;AI+Safety+%26+Security+Research;Building+Tools+That+Work." alt="Flame Codes specialties" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=1200&color=F97316&center=true&vCenter=true&width=640&lines=Python+Automation+%26+Bot+Engineering;APK+%26+Windows+Binary+Reverse+Engineering;AI+Safety+%26+Application+Security+Research;Production+Backends+%26+Desktop+Software;Building+Tools+That+Work.">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=1200&color=EA580C&center=true&vCenter=true&width=640&lines=Python+Automation+%26+Bot+Engineering;APK+%26+Windows+Binary+Reverse+Engineering;AI+Safety+%26+Application+Security+Research;Production+Backends+%26+Desktop+Software;Building+Tools+That+Work.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=1200&color=EA580C&center=true&vCenter=true&width=640&lines=Python+Automation+%26+Bot+Engineering;APK+%26+Windows+Binary+Reverse+Engineering;AI+Safety+%26+Application+Security+Research;Production+Backends+%26+Desktop+Software;Building+Tools+That+Work." alt="Flame Codes Specialties" />
 </picture>
 
 <br />
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Hybrid_devs)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801952081184)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:flamexd27@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Flame-Codes)
+![Availability](https://img.shields.io/badge/STATUS-AVAILABLE_FOR_PROJECTS-16A34A?style=flat-square&labelColor=0F0F12)
+&nbsp;
+![Location](https://img.shields.io/badge/LOCATION-DHAKA%2C_BANGLADESH-27272A?style=flat-square&labelColor=0F0F12)
+
+<br /><br />
+
+<a href="https://t.me/Hybrid_devs">
+  <img src="https://img.shields.io/badge/START_A_PROJECT-TELEGRAM-F97316?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0F0F12" alt="Telegram — Hybrid_devs" />
+</a>
+&nbsp;
+<a href="https://wa.me/8801952081184">
+  <img src="https://img.shields.io/badge/WHATSAPP-DIRECT-18181B?style=for-the-badge&logo=whatsapp&logoColor=25D366&labelColor=0F0F12" alt="WhatsApp" />
+</a>
+&nbsp;
+<a href="mailto:flamexd27@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-INQUIRY-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0F0F12" alt="Email" />
+</a>
 
 </div>
 
----
-
-## About Flame Codes
-
-I'm a **Python developer** from Bangladesh 🇧🇩. My core focus is building reliable automation tools, desktop software, and reverse engineering (Android APKs, Windows apps & network protocols).
-
-I also explore AI safety, application security, and full-stack web development.
-
-I believe in writing software that doesn't just work, but works consistently and dependably.
-
-- **Focus:** Python Automation (Bots, Scrapers & Workflows), Desktop Software & Reverse Engineering
-- **Security & Research:** APK & Windows Analysis, SSL Unpinning, AI Safety & Security Analysis
-- **Ask me about:** Python automation, reverse engineering, Telegram bots, or web development
-- **Location:** Dhaka, Bangladesh 🇧🇩
+<br />
 
 ---
 
-## Tech Stack & Capabilities
+### Overview
 
-### Python & Automation
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![ADB](https://img.shields.io/badge/ADB-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-### Reverse Engineering & Security
-
-![Ghidra](https://img.shields.io/badge/Ghidra-BF1E2E?style=for-the-badge&logoColor=white)
-![Frida](https://img.shields.io/badge/Frida-FF0000?style=for-the-badge&logo=python&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![APK Analysis](https://img.shields.io/badge/APK_Analysis-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Windows Reversing](https://img.shields.io/badge/Windows_Reversing-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![SSL Unpinning](https://img.shields.io/badge/SSL_Unpinning-DC143C?style=for-the-badge&logoColor=white)
-
-### Frontend & Backend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<table width="100%">
+  <tr>
+    <td width="60%" valign="top">
+      <p>
+        I'm <strong>Flame Naim</strong>, a Python developer and security researcher from Bangladesh building under <strong>Flame Codes</strong>. My core focus is engineering dependable automation systems, desktop software, and deep reverse engineering across Android APKs, Windows binaries, and network protocols.
+      </p>
+      <p>
+        Beyond automation and reversing, I work across AI safety, application security, and full-stack web engineering — writing software designed not just to run once, but to hold up consistently in production.
+      </p>
+    </td>
+    <td width="40%" valign="top">
+      <strong>Profile Index</strong><br /><br />
+      <code>Identity</code> &nbsp;Flame Codes · Flame Naim<br />
+      <code>Core</code> &nbsp;&nbsp;&nbsp;&nbsp;Automation · Bots · Desktop<br />
+      <code>Research</code> &nbsp;APK · Windows · SSL · AI Safety<br />
+      <code>Based In</code> &nbsp;Dhaka, Bangladesh<br />
+      <code>Telegram</code> &nbsp;<a href="https://t.me/Hybrid_devs">@Hybrid_devs</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## What I Do
+### Capabilities
 
-| Area | Focus & Practical Implementation |
-| :--- | :--- |
-| **Automation & Bot Engineering** | Scalable web scrapers, custom Telegram bots, and automated task workflows |
-| **Desktop Applications** | Production-ready cross-platform desktop software built with PyQt5 and CustomTkinter |
-| **Reverse Engineering & Security** | APK and Windows application analysis, dynamic instrumentation, API inspection, and SSL unpinning |
-| **AI Safety & Security Analysis** | Investigating AI vulnerabilities, prompt issues, and security weaknesses |
-| **Full-Stack Web Development** | FastAPI, Django, Flask, and Node.js backends with responsive interfaces |
-| **Database Architecture** | Data storage and querying across MongoDB, PostgreSQL, SQLite, and MySQL |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 / Automation &amp; Bot Engineering</strong><br /><br />
+      Scalable web scrapers, headless browser workflows, and commercial Telegram bots engineered for speed and reliability.<br /><br />
+      <code>Python</code> <code>Playwright</code> <code>Selenium</code> <code>Telegram API</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 / Reverse Engineering &amp; Security</strong><br /><br />
+      Android APK and Windows binary analysis, dynamic instrumentation, API inspection, and SSL unpinning research.<br /><br />
+      <code>Ghidra</code> <code>Frida</code> <code>Burp Suite</code> <code>ADB</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 / Desktop Applications</strong><br /><br />
+      Production-ready cross-platform desktop tools with responsive interfaces and dependable local execution.<br /><br />
+      <code>Python</code> <code>PyQt5</code> <code>CustomTkinter</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 / Full-Stack Web &amp; APIs</strong><br /><br />
+      High-throughput backend APIs and clean frontend interfaces designed for real-world client workloads.<br /><br />
+      <code>FastAPI</code> <code>Django</code> <code>Flask</code> <code>Node.js</code> <code>React</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>05 / AI Safety &amp; Security Analysis</strong><br /><br />
+      Evaluating model vulnerabilities, prompt security boundaries, and application-level AI weaknesses.<br /><br />
+      <code>AI Safety</code> <code>Red Teaming</code> <code>Security Research</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>06 / Database Architecture</strong><br /><br />
+      Structured data modeling, storage optimization, and reliable querying across relational and NoSQL engines.<br /><br />
+      <code>PostgreSQL</code> <code>MongoDB</code> <code>MySQL</code> <code>SQLite</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Work Principles
+### Technical Stack
 
-- Write software that is easy to understand and maintain.
-- Build for real use, stable delivery, and predictable results.
-- Use clean architecture and reliable integrations.
-- Improve performance without unnecessary complexity.
-- Release projects that solve real problems.
+<table width="100%">
+  <tr>
+    <td width="25%" valign="middle"><strong>Python &amp; Automation</strong></td>
+    <td valign="middle">
+      <img src="https://img.shields.io/badge/Python-0F0F12?style=flat-square&logo=python&logoColor=F97316" alt="Python" />
+      <img src="https://img.shields.io/badge/Playwright-0F0F12?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" />
+      <img src="https://img.shields.io/badge/Selenium-0F0F12?style=flat-square&logo=selenium&logoColor=43B02A" alt="Selenium" />
+      <img src="https://img.shields.io/badge/PyQt5-0F0F12?style=flat-square&logo=qt&logoColor=41CD52" alt="PyQt5" />
+      <img src="https://img.shields.io/badge/CustomTkinter-0F0F12?style=flat-square&logo=python&logoColor=38BDF8" alt="CustomTkinter" />
+      <img src="https://img.shields.io/badge/Telegram_Bots-0F0F12?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram Bots" />
+      <img src="https://img.shields.io/badge/ADB-0F0F12?style=flat-square&logo=android&logoColor=3DDC84" alt="ADB" />
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="middle"><strong>Reversing &amp; Security</strong></td>
+    <td valign="middle">
+      <img src="https://img.shields.io/badge/Ghidra-0F0F12?style=flat-square&logoColor=FFFFFF" alt="Ghidra" />
+      <img src="https://img.shields.io/badge/Frida-0F0F12?style=flat-square&logo=python&logoColor=EF4444" alt="Frida" />
+      <img src="https://img.shields.io/badge/Burp_Suite-0F0F12?style=flat-square&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" />
+      <img src="https://img.shields.io/badge/APK_Analysis-0F0F12?style=flat-square&logo=android&logoColor=3DDC84" alt="APK Analysis" />
+      <img src="https://img.shields.io/badge/Windows_Reversing-0F0F12?style=flat-square&logoColor=38BDF8" alt="Windows Reversing" />
+      <img src="https://img.shields.io/badge/SSL_Unpinning-0F0F12?style=flat-square&logoColor=F97316" alt="SSL Unpinning" />
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="middle"><strong>Frontend &amp; Backend</strong></td>
+    <td valign="middle">
+      <img src="https://img.shields.io/badge/HTML5-0F0F12?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-0F0F12?style=flat-square&logo=css&logoColor=1572B6" alt="CSS3" />
+      <img src="https://img.shields.io/badge/JavaScript-0F0F12?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/React-0F0F12?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/FastAPI-0F0F12?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Django-0F0F12?style=flat-square&logo=django&logoColor=22C55E" alt="Django" />
+      <img src="https://img.shields.io/badge/Flask-0F0F12?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask" />
+      <img src="https://img.shields.io/badge/Node.js-0F0F12?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="middle"><strong>Databases</strong></td>
+    <td valign="middle">
+      <img src="https://img.shields.io/badge/MongoDB-0F0F12?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/PostgreSQL-0F0F12?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/SQLite-0F0F12?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
+      <img src="https://img.shields.io/badge/MySQL-0F0F12?style=flat-square&logo=mysql&logoColor=60A5FA" alt="MySQL" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Connect with Me
+### Engineering Principles
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <strong>01. Clarity First</strong><br /><br />
+      <sub>Clean architecture and readable codebases that stay easy to maintain long after handoff.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>02. Built for Production</strong><br /><br />
+      <sub>Engineered for real-world workloads, predictable delivery, and reliable integrations.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>03. Zero Bloat</strong><br /><br />
+      <sub>Practical performance and focused tools that solve the exact problem without unnecessary complexity.</sub>
+    </td>
+  </tr>
+</table>
+
+---
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Hybrid_devs)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801952081184)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:flamexd27@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Flame-Codes)
+### Work With Flame Codes
 
-</div>
+<p>Have an automation pipeline, custom bot, API, or research project in mind? Reach out directly with your scope.</p>
 
----
+<a href="https://t.me/Hybrid_devs">
+  <img src="https://img.shields.io/badge/Telegram-@Hybrid__devs-0F0F12?style=flat-square&logo=telegram&logoColor=26A5E4&labelColor=18181B" alt="Telegram" />
+</a>
+&nbsp;
+<a href="https://wa.me/8801952081184">
+  <img src="https://img.shields.io/badge/WhatsApp-Message-0F0F12?style=flat-square&logo=whatsapp&logoColor=25D366&labelColor=18181B" alt="WhatsApp" />
+</a>
+&nbsp;
+<a href="mailto:flamexd27@gmail.com">
+  <img src="https://img.shields.io/badge/Email-flamexd27%40gmail.com-0F0F12?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=18181B" alt="Email" />
+</a>
+&nbsp;
+<a href="https://github.com/Flame-Codes">
+  <img src="https://img.shields.io/badge/GitHub-Flame--Codes-0F0F12?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=18181B" alt="GitHub" />
+</a>
 
-<div align="center">
+<br /><br />
 
-![Profile Views](https://komarev.com/ghpvc/?username=Flame-Codes&color=F97316&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=Flame-Codes&color=F97316&style=flat-square&label=PROFILE+VIEWS)
 
-<i>Flame Codes — Precision in code, reliability in production.</i>
+<br />
+
+<sub><strong>FLAME CODES</strong> &nbsp;·&nbsp; Precision in code, reliability in production.</sub>
 
 </div>
