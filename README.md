@@ -67,7 +67,7 @@ Every project under Flame Codes follows the same principle: clean architecture, 
 ![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-18181B?style=flat-square&logo=telegram&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-18181B?style=flat-square&logo=burpsuite&logoColor=white)
 ![Frida](https://img.shields.io/badge/Frida-18181B?style=flat-square&logo=python&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-18181B?style=flat-square&logo=white)
+![Ghidra](https://img.shields.io/badge/Ghidra-18181B?style=flat-square&logoColor=white)
 ![ADB](https://img.shields.io/badge/ADB-18181B?style=flat-square&logo=android&logoColor=white)
 
 **Data & Infrastructure**
